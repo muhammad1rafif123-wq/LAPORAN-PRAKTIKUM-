@@ -6,6 +6,7 @@ for i in range(n):
     stock[parts[0]] = int(parts[1])
 
 m = int(input())
+
 for i in range(m):
     parts = input().split()
     item = parts[0]
@@ -17,4 +18,5 @@ for i in range(m):
     else:
         stock[item] -= sold
         print(f"Terjual {item} {sold}, sisa {stock[item]}")
+
 print("Stok akhir :", stock)
